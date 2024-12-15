@@ -1,0 +1,19 @@
+{
+  "name": "ai-secret-rotator",
+  "version": "1.0.0",
+  "description": "Node.js Secret Rotator AI",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/rotation.test.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.454.0",
+    "dotenv": "^16.3.1",
+    "openai": "^4.0.0",
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
